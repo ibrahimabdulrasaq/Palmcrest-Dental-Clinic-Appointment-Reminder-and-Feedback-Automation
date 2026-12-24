@@ -8,6 +8,14 @@ The project consists of three connected workflows that handle appointment remind
 
 Using n8n, Google Sheets, Gmail, Tally and Telegram, the system automates communication with patients and helps the clinic keep track of feedback submissions.
 
+<img width="1366" height="572" alt="Workflow Screenshot" src="https://github.com/user-attachments/assets/adc37cee-3152-47cf-8097-86d28f879453" />
+
+<img width="688" height="478" alt="Appointment Workflow Run Case" src="https://github.com/user-attachments/assets/6c7c1e48-e8d6-47c8-85d9-76c610d7e6d1" />
+
+<img width="680" height="467" alt="Feedback Request Workflow Run Case" src="https://github.com/user-attachments/assets/4ac26e32-a446-4593-8139-a1396b69ea95" />
+
+<img width="663" height="465" alt="Feedback Collection Workflow Run Case" src="https://github.com/user-attachments/assets/0635164b-69dd-449a-bea1-13bced432d26" />
+
 ## Project Objectives
 
 - Automate appointment reminder emails for patients with upcoming appointments.
@@ -45,7 +53,10 @@ This workflow automatically checks appointment records and sends reminder emails
 5. **Send Reminder Email:** Sends an appointment reminder to the patient through Gmail.
 6. **Update Google Sheets:** Updates the `reminder_sent` field to `Yes` after the reminder email is sent.
 
-### Workflow Diagram
+### Workflow Process Mapping
+<img width="1032" height="2802" alt="image" src="https://github.com/user-attachments/assets/24915773-a476-46f1-acd4-40569d8cfa32" />
+
+### Implemented Workflow Diagram (What I implemented in n8n)
 
 ```mermaid
 flowchart TD
@@ -94,7 +105,10 @@ The feedback request email contains a link to a Tally feedback form.
 5. **Send Feedback Request Email:** Sends the patient an email containing a link to the Tally feedback form.
 6. **Update Google Sheets:** Updates the `feedback_sent` field to `Yes` after the feedback request email is sent.
 
-### Workflow Diagram
+### Workflow Process Mapping
+<img width="1030" height="3028" alt="image" src="https://github.com/user-attachments/assets/af4f5a40-2024-47e2-bca6-c667dbc1c945" />
+
+### Implemented Workflow Diagram (What I implemented in n8n)
 
 ```mermaid
 flowchart TD
@@ -201,6 +215,11 @@ The fields include:
 - `reminder_sent`
 - `feedback_sent`
 
+### Test Data Sample
+
+<img width="1366" height="630" alt="Appointment Test Data sheet" src="https://github.com/user-attachments/assets/36bcb5e8-40eb-459c-a3eb-366a8af68255" />
+
+
 ### 2. Feedback Responses
 
 This sheet stores feedback submitted through the Tally form.
@@ -212,9 +231,15 @@ The fields include:
 - `comment`
 - `submitted_at`
 
+### Sample Response
+
+<img width="1366" height="636" alt="Feebback Response Sheet" src="https://github.com/user-attachments/assets/ce24d367-fbdc-4b8f-abc1-a393c5207f78" />
+
 ---
 
 ## Overall Project Architecture
+
+<img width="1366" height="572" alt="Workflow Screenshot" src="https://github.com/user-attachments/assets/92a9d458-1cac-42d4-84ed-fe6f4d76c99d" />
 
 The project consists of three workflows working together:
 
