@@ -281,9 +281,6 @@ The screenshot below provides a visual record of successful workflow executions 
 
 ## Overall Project Architecture
 
-[Keep your existing overall project architecture documentation and Mermaid diagram here.]
-## Overall Project Architecture
-
 <img width="1366" height="572" alt="Workflow Screenshot" src="https://github.com/user-attachments/assets/92a9d458-1cac-42d4-84ed-fe6f4d76c99d" />
 
 The project consists of three workflows working together:
