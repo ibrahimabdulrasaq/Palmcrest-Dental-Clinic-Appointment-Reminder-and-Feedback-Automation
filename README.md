@@ -6,7 +6,7 @@ The Palmcrest Dental Clinic Appointment Reminder and Feedback Automation is an n
 
 The project consists of three connected workflows that handle appointment reminders, post-appointment feedback requests and patient feedback collection.
 
-Using n8n, Google Sheets, Gmail, Tally and Telegram, the system automates communication with patients and helps the clinic keep track of feedback submissions.
+Using n8n, Google Sheets, Gmail, Tally and Telegram, I built a system that automates communication with patients and helps the clinic keep track of feedback submissions.
 
 <img width="1366" height="572" alt="Workflow Screenshot" src="https://github.com/user-attachments/assets/adc37cee-3152-47cf-8097-86d28f879453" />
 
